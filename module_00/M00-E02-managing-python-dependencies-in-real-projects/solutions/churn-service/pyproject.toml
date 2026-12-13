@@ -1,0 +1,22 @@
+[project]
+name = "churn-service"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "polars>=2.1.0",
+    "scikit-learn>=1.9.1",
+]
+
+[dependency-groups]
+test = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+]
+dev = [
+    {include-group = "test"},
+    "jupyterlab>=4.6.6",
+    "matplotlib>=3.11.2",
+    "mypy>=2.4.1",
+    "ruff>=0.17.5",
+]
